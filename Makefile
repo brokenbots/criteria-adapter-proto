@@ -12,8 +12,9 @@ GO_MOD_OUTDATED_VERSION := v0.9.0
 GOMAJOR_VERSION         := v0.15.0
 BUF_VERSION             := v1.54.0
 # BREAK_TAG is the tag proto-lint runs buf breaking against (additive-only
-# waves must stay wire-compatible with the last released contract).
-BREAK_TAG               := v0.6.0
+# waves must stay wire-compatible with the last released contract, i.e. the
+# latest tagged release — not the unreleased main tip).
+BREAK_TAG               := v0.8.0
 
 .PHONY: help build test vet tidy vuln-scan deps-outdated deps-majors proto proto-lint
 

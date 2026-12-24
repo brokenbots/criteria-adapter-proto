@@ -10,7 +10,7 @@ jobs:
     name: Build & test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.2
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
@@ -19,14 +19,13 @@ jobs:
       - run: go vet ./...
       - run: go test ./...
 
-  # WS49 — vulnerability gate (osv-scanner) over the Go module. BLOCKING
-  # (tree clean: go directive 1.26.4). npm/pip ecosystem advisories are covered
-  # by Dependabot (WS50).
+  # WS49 — vulnerability gate (osv-scanner) over the Go module. BLOCKING.
+  # npm/pip ecosystem advisories are covered by Dependabot (WS50).
   osv-scan:
     name: Vulnerability scan (osv-scanner)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.2
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
@@ -39,7 +38,7 @@ jobs:
     name: Dependency freshness (report-only)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.2
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
