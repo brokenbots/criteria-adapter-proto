@@ -6,10 +6,10 @@ they upgrade.
 
 | Consumer | Language | Package / module | Pinned version | Consumes published package? |
 |---|---|---|---|---|
-| [criteria](https://github.com/brokenbots/criteria) (host) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.5.1` | ✅ yes |
-| [criteria-go-adapter-sdk](https://github.com/brokenbots/criteria-go-adapter-sdk) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.5.1` | ✅ yes |
-| [criteria-adapter-copilot](https://github.com/brokenbots/criteria-adapter-copilot) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.5.1` | ✅ yes |
-| [criteria-adapter-shell](https://github.com/brokenbots/criteria-adapter-shell) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.5.1` | ✅ yes |
+| [criteria](https://github.com/brokenbots/criteria) (host) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.8.0` | ✅ yes |
+| [criteria-go-adapter-sdk](https://github.com/brokenbots/criteria-go-adapter-sdk) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.7.1-0.20261019051615-3a3aa0c1cb85` (main tip `3a3aa0c`) | ✅ yes |
+| [criteria-adapter-copilot](https://github.com/brokenbots/criteria-adapter-copilot) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.7.1-0.20261019051615-3a3aa0c1cb85` (main tip `3a3aa0c`) | ✅ yes |
+| [criteria-adapter-shell](https://github.com/brokenbots/criteria-adapter-shell) | Go | `github.com/brokenbots/criteria-adapter-proto` | `v0.7.1-0.20261019051615-3a3aa0c1cb85` (main tip `3a3aa0c`) | ✅ yes |
 | [criteria-typescript-adapter-sdk](https://github.com/brokenbots/criteria-typescript-adapter-sdk) | TypeScript | `@criteria/adapter-proto` | — | ⏳ bundles its own proto; switches after the first npm publish |
 | [criteria-python-adapter-sdk](https://github.com/brokenbots/criteria-python-adapter-sdk) | Python | `criteria-adapter-proto` | — | ⏳ bundles its own proto; switches after the first PyPI publish |
 

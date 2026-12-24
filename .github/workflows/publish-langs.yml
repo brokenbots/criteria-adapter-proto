@@ -18,8 +18,12 @@ jobs:
   npm:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.2
       - uses: bufbuild/buf-setup-action@v1
+        with:
+          # Pinned to the same buf the Makefile uses locally (repo doctrine:
+          # no floating @latest). Keep in sync with BUF_VERSION.
+          version: v1.54.0
       - run: buf generate --template buf.gen.multi.yaml
       - uses: actions/setup-node@v6
         with:
@@ -45,8 +49,12 @@ jobs:
   pypi:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6.0.2
       - uses: bufbuild/buf-setup-action@v1
+        with:
+          # Pinned to the same buf the Makefile uses locally (repo doctrine:
+          # no floating @latest). Keep in sync with BUF_VERSION.
+          version: v1.54.0
       - run: buf generate --template buf.gen.multi.yaml
       - uses: actions/setup-python@v5
         with:

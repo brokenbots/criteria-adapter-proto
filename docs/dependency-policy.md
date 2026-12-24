@@ -63,7 +63,8 @@ Applying the upgrades:
 
 [`.github/dependabot.yml`](../.github/dependabot.yml) is configured to:
 
-- cover this Go module plus the `github-actions` ecosystem;
+- cover the four ecosystems: this Go module, the `npm` (`/npm`) and `pip`
+  (`/python`) package manifests, plus the `github-actions` ecosystem;
 - **not** ignore `semver-major` updates (majors it raises are *signals* — drive
   them with `gomajor`);
 - apply a **7-day cooldown** (`cooldown: default-days: 7`); security updates are
